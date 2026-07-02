@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xml>
+	<Name value="PickupOwnCrates" />
+	<DisplayName value="Pickup Own Crates" />
+	<Version value="1.0.0" />
+	<Description value="A simple mod that allows players to pick up their own placed storage crates." />
+	<Author value="goemoncode" />
+	<Website value="" />
+</xml>

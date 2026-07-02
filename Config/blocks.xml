@@ -1,0 +1,7 @@
+<patch>
+  <append xpath="/blocks/block[contains(@name, 'WritableCrate') or @name='keystoneBlock']/property[@class='CompositeFeatures']">
+    <property class="TEFeaturePickup">
+      <property name="TakeDelay" value="5" />
+    </property>
+  </append>
+</patch>
