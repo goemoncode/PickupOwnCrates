@@ -4,7 +4,7 @@ A simple quality-of-life mod that allows players to pick up their own placed cra
 
 _Features:_
 
-- You can pick up storage crates you have placed.
+- You can pick up storage crates, wall safes, and gun safes you have placed.
 - You can also pick up your own Land Claim Blocks.
 - Items inside crates will drop on the ground upon pickup.
 - Requires a Land Claim Block area to pick up crates.
